@@ -50,4 +50,4 @@ def demo():
     print("Services:"); p.summary()
     errors = p.validate()
     print(f"Validation: {'OK' if not errors else errors}")
-if __name__ == "__main__": demo()\n
+if __name__ == "__main__": demo()

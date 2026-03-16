@@ -1,1 +1,9 @@
-# docker-compose-py\nDocker Compose Parser - parse and validate docker-compose YAML subset\n\nZero-dependency Python CLI tool.\n\n## Usage\n```bash\npython3 docker_compose.py\n```\n
+# docker-compose-py
+Docker Compose Parser - parse and validate docker-compose YAML subset
+
+Zero-dependency Python CLI tool.
+
+## Usage
+```bash
+python3 docker_compose.py
+```
